@@ -1,0 +1,629 @@
+// ============================================
+// SECCIÓN 1: PALETA DE COLORES PRINCIPAL
+// ============================================
+// Define los colores base del sistema de diseño
+// Estos colores se usan como referencia en todo el proyecto
+
+$color-primario: #3498db;    // Azul - Color principal para botones, enlaces y elementos destacados
+$color-secundario: #2ecc71;  // Verde - Indica éxito, confirmaciones y acciones positivas
+$color-terciario: #e74c3c;   // Rojo - Para errores, alertas críticas y acciones destructivas
+$color-fondo: #ecf0f1;       // Gris claro - Fondo general de la aplicación
+$color-texto: #2c3e50;       // Gris oscuro - Color principal del texto para buena legibilidad
+$color-acento: #9b59b6;      // Púrpura - Para elementos que necesitan destacar sin ser primarios
+$color-borde: #bdc3c7;       // Gris medio - Bordes de inputs, cards y divisores
+
+// ============================================
+// SECCIÓN 2: COLORES DERIVADOS Y ESTADOS
+// ============================================
+// Colores calculados automáticamente para estados interactivos
+
+$color-hover: darken($color-primario, 10%);      // Azul más oscuro - Estado hover de elementos primarios
+$color-activo: lighten($color-secundario, 10%);  // Verde más claro - Estado activo/seleccionado
+$color-disabled: #95a5a6;                        // Gris - Elementos deshabilitados o inactivos
+
+
+// ============================================
+// SECCIÓN 3: TIPOGRAFÍA BASE
+// ============================================
+// Define los tamaños de fuente estándar del proyecto
+
+$font-size-base: 16px;   // Tamaño base de texto (párrafos, contenido general)
+$font-size-large: 20px;  // Texto grande (subtítulos, elementos destacados)
+$font-size-small: 12px;  // Texto pequeño (etiquetas, notas, helpers)
+
+
+// ============================================
+// SECCIÓN 4: ESPACIADO Y MÁRGENES
+// ============================================
+// Sistema de espaciado consistente para padding y margin
+
+$spacing-base: 16px;   // Espaciado estándar (uso general)
+$spacing-large: 24px;  // Espaciado grande (separación entre secciones)
+$spacing-small: 8px;   // Espaciado pequeño (elementos muy cercanos)
+
+
+// ============================================
+// SECCIÓN 5: PROPIEDADES VISUALES GENERALES
+// ============================================
+// Configuración común de bordes, sombras y transiciones
+
+$border-radius: 4px;                         // Radio de borde para esquinas redondeadas
+$box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);  // Sombra sutil estándar para elevación
+$transition-duration: 0.3s;                  // Duración de transiciones CSS
+$transition-ease: ease-in-out;               // Función de timing para transiciones suaves
+
+
+// ============================================
+// SECCIÓN 6: Z-INDEX (CAPAS DE PROFUNDIDAD)
+// ============================================
+// Control del orden de apilamiento de elementos
+
+$z-index-modal: 1000;     // Modales y ventanas emergentes (capa superior)
+$z-index-dropdown: 900;   // Menús desplegables
+$z-index-tooltip: 800;    // Tooltips y mensajes flotantes
+
+
+// ============================================
+// SECCIÓN 7: FAMILIAS DE FUENTES
+// ============================================
+// Tipografías para diferentes tipos de contenido
+
+$font-family-base: 'Helvetica Neue', Helvetica, Arial, sans-serif;  // Fuente del cuerpo de texto
+$font-family-heading: 'Georgia', serif;                              // Fuente para títulos y headings
+
+
+// ============================================
+// SECCIÓN 8: ALTURA DE LÍNEA
+// ============================================
+// Espaciado vertical entre líneas de texto
+
+$line-height-base: 1.5;     // Para texto de cuerpo (mejor legibilidad)
+$line-height-heading: 1.2;  // Para títulos (más compacto)
+
+
+// ============================================
+// SECCIÓN 9: LAYOUT Y CONTENEDORES
+// ============================================
+// Configuración de ancho máximo y responsive
+
+$max-width-container: 1200px;  // Ancho máximo del contenedor principal
+
+
+// ============================================
+// SECCIÓN 10: BREAKPOINTS RESPONSIVE
+// ============================================
+// Puntos de quiebre para diseño adaptativo
+
+$breakpoint-mobile: 480px;   // Hasta 480px - Móviles pequeños
+$breakpoint-tablet: 768px;   // Hasta 768px - Tablets
+$breakpoint-desktop: 1024px; // Desde 1024px - Desktop
+
+
+// ============================================
+// SECCIÓN 11: SISTEMA DE GRID
+// ============================================
+// Configuración para layout de columnas tipo Bootstrap
+
+$grid-columns: 12;              // Número de columnas en el grid
+$grid-gutter-width: 16px;       // Espacio entre columnas
+$grid-container-padding: 16px;  // Padding del contenedor del grid
+
+
+// ============================================
+// SECCIÓN 12: ANIMACIONES GENERALES
+// ============================================
+// Configuración para efectos animados
+
+$animation-duration: 0.4s;    // Duración de animaciones
+$animation-ease: ease-in-out; // Función de timing para animaciones
+
+
+// ============================================
+// SECCIÓN 13: SOMBRAS PREDEFINIDAS
+// ============================================
+// Tres niveles de elevación visual
+
+$shadow-light: 0 1px 3px rgba(0, 0, 0, 0.1);    // Sombra sutil (elevación baja)
+$shadow-medium: 0 4px 6px rgba(0, 0, 0, 0.1);   // Sombra media (elevación moderada)
+$shadow-heavy: 0 10px 20px rgba(0, 0, 0, 0.2);  // Sombra pronunciada (elevación alta)
+
+
+// ============================================
+// SECCIÓN 14: TAMAÑOS DE ICONOS
+// ============================================
+// Tamaños estandarizados para iconografía
+
+$icon-size-small: 16px;   // Iconos pequeños (inline con texto)
+$icon-size-medium: 24px;  // Iconos medianos (uso general)
+$icon-size-large: 32px;   // Iconos grandes (destacados)
+
+
+// ============================================
+// SECCIÓN 15: COLORES DE ICONOS
+// ============================================
+// Estados de color para iconografía
+
+$icon-color: $color-texto;             // Color base de iconos
+$icon-hover-color: $color-primario;    // Color al pasar el mouse
+$icon-active-color: $color-secundario; // Color cuando está activo
+$icon-disabled-color: $color-disabled; // Color cuando está deshabilitado
+
+
+// ============================================
+// SECCIÓN 16: BOTONES
+// ============================================
+// Estilización completa de botones y sus estados
+
+$button-bg-color: $color-primario;         // Fondo del botón por defecto
+$button-padding-vertical: 10px;            // Padding superior/inferior
+$button-padding-horizontal: 20px;          // Padding izquierdo/derecho
+$button-border-radius: 4px;                // Esquinas redondeadas
+$button-font-size: 16px;                   // Tamaño de texto
+$button-hover-bg: $color-hover;            // Fondo al hacer hover
+$button-active-bg: $color-activo;          // Fondo al hacer clic
+$button-disabled-bg: $color-disabled;      // Fondo cuando está deshabilitado
+$button-text-color: #ffffff;               // Color del texto (blanco)
+$button-border-color: transparent;         // Sin borde visible
+
+
+// ============================================
+// SECCIÓN 17: INPUTS Y CAMPOS DE FORMULARIO
+// ============================================
+// Estilización de campos de entrada de datos
+
+$input-bg-color: #ffffff;                              // Fondo blanco
+$input-padding: 10px;                                  // Espaciado interno
+$input-border-color: $color-borde;                     // Borde gris normal
+$input-border-radius: 4px;                             // Esquinas redondeadas
+$input-focus-border-color: $color-primario;            // Borde azul al enfocar
+$input-placeholder-color: lighten($color-texto, 40%);  // Texto placeholder gris claro
+$input-disabled-bg: $color-fondo;                      // Fondo gris cuando está deshabilitado
+$input-disabled-border-color: $color-borde;            // Borde cuando está deshabilitado
+$input-disabled-text-color: $color-disabled;           // Texto gris cuando está deshabilitado
+
+
+// ============================================
+// SECCIÓN 18: CARDS (TARJETAS)
+// ============================================
+// Contenedores de contenido con elevación
+
+$card-padding: 20px;              // Espaciado interno
+$card-border-radius: 8px;         // Esquinas más redondeadas que botones
+$card-box-shadow: $box-shadow;    // Sombra para dar sensación de elevación
+$card-bg-color: #ffffff;          // Fondo blanco
+$card-border-color: $color-borde; // Borde opcional gris
+
+
+// ============================================
+// SECCIÓN 19: MODALES (VENTANAS EMERGENTES)
+// ============================================
+// Diálogos que aparecen sobre el contenido
+
+$modal-bg-color: rgba(0, 0, 0, 0.5);  // Fondo oscuro semitransparente (overlay)
+$modal-content-bg: #ffffff;           // Fondo blanco del contenido del modal
+$modal-padding: 20px;                 // Espaciado interno del contenido
+$modal-border-radius: 8px;            // Esquinas redondeadas
+
+
+// ============================================
+// SECCIÓN 20: TOOLTIPS
+// ============================================
+// Mensajes contextuales pequeños
+
+$tooltip-bg-color: $color-texto;  // Fondo oscuro para contraste
+$tooltip-text-color: #ffffff;     // Texto blanco
+$tooltip-padding: 8px;            // Espaciado compacto
+$tooltip-border-radius: 4px;      // Esquinas redondeadas
+
+
+// ============================================
+// SECCIÓN 21: DROPDOWNS (MENÚS DESPLEGABLES)
+// ============================================
+// Menús que se despliegan al hacer clic
+
+$dropdown-bg-color: #ffffff;                    // Fondo blanco
+$dropdown-border-color: $color-borde;           // Borde gris
+$dropdown-item-hover-bg: $color-fondo;          // Fondo gris claro al hacer hover
+$dropdown-item-active-bg: $color-primario;      // Fondo azul cuando está activo
+$dropdown-item-text-color: $color-texto;        // Texto oscuro normal
+$dropdown-item-hover-text-color: #ffffff;       // Texto blanco al hacer hover
+$dropdown-item-active-text-color: #ffffff;      // Texto blanco cuando está activo
+
+
+// ============================================
+// SECCIÓN 22: NAVBAR (BARRA DE NAVEGACIÓN)
+// ============================================
+// Barra superior de navegación del sitio
+
+$navbar-height: 60px;                                // Altura fija
+$navbar-bg-color: $color-primario;                   // Fondo azul
+$navbar-text-color: #ffffff;                         // Texto blanco
+$navbar-link-hover-color: lighten($color-primario, 20%);  // Azul claro al hacer hover
+$navbar-link-active-color: darken($color-primario, 20%);  // Azul oscuro cuando está activo
+
+
+// ============================================
+// SECCIÓN 23: FOOTER (PIE DE PÁGINA)
+// ============================================
+// Barra inferior del sitio
+
+$footer-bg-color: $color-texto;                      // Fondo oscuro
+$footer-text-color: #ffffff;                         // Texto blanco
+$footer-height: 80px;                                // Altura fija
+$footer-link-hover-color: lighten($color-texto, 20%);  // Gris claro al hacer hover
+$footer-link-active-color: darken($color-texto, 20%);  // Más oscuro cuando está activo
+
+
+// ============================================
+// SECCIÓN 24: LISTAS
+// ============================================
+// Elementos de lista interactivos
+
+$list-item-hover-bg: $color-fondo;           // Fondo gris claro al hacer hover
+$list-item-active-bg: $color-primario;       // Fondo azul cuando está activo
+$list-item-text-color: $color-texto;         // Texto oscuro normal
+$list-item-hover-text-color: #ffffff;        // Texto blanco al hacer hover
+$list-item-active-text-color: #ffffff;       // Texto blanco cuando está activo
+
+
+// ============================================
+// SECCIÓN 25: BADGES (ETIQUETAS/INSIGNIAS)
+// ============================================
+// Pequeñas etiquetas para destacar información
+
+$badge-bg-color: $color-acento;       // Fondo púrpura
+$badge-text-color: #ffffff;           // Texto blanco
+$badge-padding-vertical: 4px;         // Padding superior/inferior pequeño
+$badge-padding-horizontal: 8px;       // Padding izquierdo/derecho
+$badge-border-radius: 12px;           // Muy redondeado (forma de píldora)
+
+
+// ============================================
+// SECCIÓN 26: PAGINACIÓN
+// ============================================
+// Controles de navegación entre páginas
+
+$pagination-active-bg: $color-primario;                      // Fondo azul para página activa
+$pagination-active-text-color: #ffffff;                      // Texto blanco página activa
+$pagination-hover-bg: $color-hover;                          // Fondo azul oscuro al hacer hover
+$pagination-hover-text-color: #ffffff;                       // Texto blanco al hacer hover
+$pagination-disabled-bg: $color-disabled;                    // Fondo gris cuando está deshabilitado
+$pagination-disabled-text-color: lighten($color-disabled, 20%);  // Texto gris claro deshabilitado
+
+
+// ============================================
+// SECCIÓN 27: ALERTAS Y NOTIFICACIONES
+// ============================================
+// Mensajes de feedback para el usuario
+
+// Alerta de éxito (verde claro)
+$alert-success-bg: lighten($color-secundario, 40%);
+$alert-success-text-color: darken($color-secundario, 20%);
+
+// Alerta de error (rojo claro)
+$alert-error-bg: lighten($color-terciario, 40%);
+$alert-error-text-color: darken($color-terciario, 20%);
+
+// Alerta de advertencia (púrpura claro)
+$alert-warning-bg: lighten($color-acento, 40%);
+$alert-warning-text-color: darken($color-acento, 20%);
+
+// Alerta informativa (azul claro)
+$alert-info-bg: lighten($color-primario, 40%);
+$alert-info-text-color: darken($color-primario, 20%);
+
+
+// ============================================
+// SECCIÓN 28: BREADCRUMBS (MIGAS DE PAN)
+// ============================================
+// Navegación jerárquica de ubicación
+
+$breadcrumb-bg-color: $color-fondo;         // Fondo gris claro
+$breadcrumb-text-color: $color-texto;       // Texto oscuro
+$breadcrumb-separator-color: $color-borde;  // Separador gris (>, /)
+
+
+// ============================================
+// SECCIÓN 29: TABLAS
+// ============================================
+// Estilización de datos tabulares
+
+$table-header-bg: $color-primario;         // Encabezado con fondo azul
+$table-header-text-color: #ffffff;         // Texto blanco en encabezado
+$table-row-hover-bg: $color-fondo;         // Fondo gris al hacer hover en fila
+$table-row-active-bg: $color-primario;     // Fondo azul en fila activa/seleccionada
+$table-row-active-text-color: #ffffff;     // Texto blanco en fila activa
+
+
+// ============================================
+// SECCIÓN 30: FORMULARIOS AVANZADOS
+// ============================================
+// Etiquetas y mensajes de ayuda en formularios
+
+$form-label-color: $color-texto;                    // Color de labels
+$form-helper-text-color: lighten($color-texto, 30%); // Texto de ayuda gris claro
+$form-error-text-color: $color-terciario;           // Mensajes de error en rojo
+$form-success-text-color: $color-secundario;        // Mensajes de éxito en verde
+
+
+// ============================================
+// SECCIÓN 31: BARRAS DE PROGRESO
+// ============================================
+// Indicadores de progreso/carga
+
+$progress-bar-bg: $color-borde;       // Fondo gris del track
+$progress-bar-fill-bg: $color-primario; // Fill azul del progreso
+$progress-bar-height: 20px;           // Altura de la barra
+
+
+// ============================================
+// SECCIÓN 32: SLIDERS (CONTROLES DESLIZANTES)
+// ============================================
+// Input range y controles deslizantes
+
+$slider-track-bg: $color-borde;                      // Fondo gris del track
+$slider-thumb-bg: $color-primario;                   // Círculo/thumb azul
+$slider-thumb-border-color: darken($color-primario, 10%); // Borde del thumb más oscuro
+
+
+// ============================================
+// SECCIÓN 33: TABS (PESTAÑAS)
+// ============================================
+// Navegación por pestañas
+
+$tab-active-bg: #ffffff;              // Fondo blanco para tab activa
+$tab-active-text-color: $color-primario;  // Texto azul en tab activa
+$tab-inactive-bg: $color-fondo;       // Fondo gris para tabs inactivas
+$tab-inactive-text-color: $color-texto;   // Texto oscuro en tabs inactivas
+
+
+// ============================================
+// SECCIÓN 34: TIMELINE (LÍNEA DE TIEMPO)
+// ============================================
+// Visualización cronológica de eventos
+
+$timeline-line-color: $color-borde;           // Línea vertical/horizontal gris
+$timeline-event-bg: #ffffff;                  // Fondo blanco de eventos
+$timeline-event-border-color: $color-borde;   // Borde gris de eventos
+
+
+// ============================================
+// SECCIÓN 35: CALENDARIO
+// ============================================
+// Selector de fechas y vista de calendario
+
+$calendar-header-bg: $color-primario;             // Encabezado azul
+$calendar-header-text-color: #ffffff;             // Texto blanco en encabezado
+$calendar-day-bg: #ffffff;                        // Fondo blanco de días
+$calendar-day-hover-bg: $color-fondo;             // Gris claro al hacer hover
+$calendar-day-active-bg: $color-primario;         // Azul en día seleccionado
+$calendar-day-active-text-color: #ffffff;         // Texto blanco en día seleccionado
+
+
+// ============================================
+// SECCIÓN 36: CHAT
+// ============================================
+// Componentes de mensajería/chat
+
+$chat-message-bg: #ffffff;                    // Fondo blanco de mensajes recibidos
+$chat-message-border-color: $color-borde;     // Borde gris
+$chat-message-user-bg: $color-primario;       // Fondo azul de mensajes enviados
+$chat-message-user-text-color: #ffffff;       // Texto blanco en mensajes enviados
+
+
+// ============================================
+// SECCIÓN 37: MAPAS
+// ============================================
+// Marcadores y elementos de mapas
+
+$map-marker-color: $color-acento;                    // Marcador púrpura
+$map-marker-hover-color: darken($color-acento, 10%); // Más oscuro al hacer hover
+$map-marker-active-color: lighten($color-acento, 10%); // Más claro cuando está activo
+
+
+// ============================================
+// SECCIÓN 38: NOTIFICACIONES TOAST
+// ============================================
+// Notificaciones emergentes temporales
+
+$notification-bg: $color-primario;              // Fondo azul por defecto
+$notification-text-color: #ffffff;              // Texto blanco
+$notification-success-bg: $color-secundario;    // Verde para éxito
+$notification-error-bg: $color-terciario;       // Rojo para error
+$notification-warning-bg: $color-acento;        // Púrpura para advertencia
+$notification-info-bg: $color-primario;         // Azul para información
+
+
+// ============================================
+// SECCIÓN 39: SKELETON LOADERS
+// ============================================
+// Placeholders animados durante carga
+
+$skeleton-bg: $color-borde;              // Fondo gris
+$skeleton-animation-duration: 1.5s;      // Duración de la animación de pulso
+$skeleton-animation-ease: linear;        // Animación lineal continua
+
+
+// ============================================
+// SECCIÓN 40: AVATARES
+// ============================================
+// Imágenes de perfil de usuario
+
+$avatar-size-small: 32px;        // Avatar pequeño
+$avatar-size-medium: 64px;       // Avatar mediano
+$avatar-size-large: 128px;       // Avatar grande
+$avatar-border-radius: 50%;      // Completamente circular
+$avatar-border-color: $color-borde;  // Borde gris
+$avatar-border-width: 2px;       // Grosor del borde
+
+
+// ============================================
+// SECCIÓN 41: TAGS (ETIQUETAS)
+// ============================================
+// Etiquetas removibles o seleccionables
+
+$tag-bg-color: $color-primario;                     // Fondo azul
+$tag-text-color: #ffffff;                           // Texto blanco
+$tag-padding-vertical: 4px;                         // Padding vertical pequeño
+$tag-padding-horizontal: 8px;                       // Padding horizontal
+$tag-border-radius: 12px;                           // Forma de píldora
+$tag-hover-bg: $color-hover;                        // Azul oscuro al hacer hover
+$tag-active-bg: $color-activo;                      // Verde claro cuando está activo
+$tag-disabled-bg: $color-disabled;                  // Gris cuando está deshabilitado
+$tag-disabled-text-color: lighten($color-disabled, 20%); // Texto gris claro deshabilitado
+
+
+// ============================================
+// SECCIÓN 42: STEPPER (INDICADOR DE PASOS)
+// ============================================
+// Navegación secuencial por pasos
+
+$stepper-active-bg: $color-primario;          // Fondo azul en paso activo
+$stepper-inactive-bg: $color-borde;           // Fondo gris en pasos no activos
+$stepper-active-text-color: #ffffff;          // Texto blanco en paso activo
+$stepper-inactive-text-color: $color-texto;   // Texto oscuro en pasos inactivos
+$stepper-border-color: $color-borde;          // Borde gris
+
+
+// ============================================
+// SECCIÓN 43: FILE UPLOAD (SUBIDA DE ARCHIVOS)
+// ============================================
+// Zona de arrastrar y soltar archivos
+
+$file-upload-bg: $color-fondo;                            // Fondo gris claro
+$file-upload-border-color: $color-borde;                  // Borde gris
+$file-upload-hover-bg: $color-primario;                   // Azul al arrastrar archivo
+$file-upload-hover-text-color: #ffffff;                   // Texto blanco al arrastrar
+$file-upload-active-bg: $color-secundario;                // Verde al soltar archivo
+$file-upload-active-text-color: #ffffff;                  // Texto blanco al soltar
+$file-upload-disabled-bg: $color-disabled;                // Gris cuando está deshabilitado
+$file-upload-disabled-text-color: lighten($color-disabled, 20%); // Texto gris claro
+
+
+// ============================================
+// SECCIÓN 44: RATING (CALIFICACIÓN)
+// ============================================
+// Estrellas de calificación
+
+$rating-star-color: $color-acento;                    // Púrpura para estrellas
+$rating-star-hover-color: darken($color-acento, 10%); // Más oscuro al hacer hover
+$rating-star-active-color: lighten($color-acento, 10%); // Más claro cuando está seleccionado
+$rating-star-size: 24px;                              // Tamaño de las estrellas
+
+
+// ============================================
+// SECCIÓN 45: CAROUSEL (CARRUSEL)
+// ============================================
+// Slider de imágenes o contenido
+
+$carousel-indicator-active-bg: $color-primario;      // Indicador azul activo
+$carousel-indicator-inactive-bg: $color-borde;       // Indicador gris inactivo
+$carousel-control-bg: rgba(0, 0, 0, 0.5);           // Fondo oscuro de controles prev/next
+$carousel-control-hover-bg: rgba(0, 0, 0, 0.7);     // Más oscuro al hacer hover
+
+
+// ============================================
+// SECCIÓN 46: LIGHTBOX
+// ============================================
+// Visor de imágenes en pantalla completa
+
+$lightbox-bg-color: rgba(0, 0, 0, 0.8);  // Fondo oscuro semitransparente
+$lightbox-content-bg: #ffffff;           // Fondo blanco del contenido
+$lightbox-padding: 20px;                 // Espaciado interno
+$lightbox-border-radius: 8px;            // Esquinas redondeadas
+
+
+// ============================================
+// SECCIÓN 47: SCROLLBAR PERSONALIZADA
+// ============================================
+// Estilización de barras de scroll
+
+$scrollbar-thumb-bg: $color-borde;                     // "Pulgar" gris de la scrollbar
+$scrollbar-thumb-hover-bg: darken($color-borde, 10%);  // Más oscuro al hacer hover
+$scrollbar-track-bg: $color-fondo;                     // "Track" gris claro del fondo
+$scrollbar-width: 8px;                                 // Ancho de la scrollbar
+
+
+// ============================================
+// SECCIÓN 48: SOMBRAS ESPECIALES
+// ============================================
+// Efectos de sombra adicionales
+
+$shadow-glow: 0 0 10px rgba(0, 0, 0, 0.2);         // Sombra de resplandor
+$shadow-inset: inset 0 2px 4px rgba(0, 0, 0, 0.1); // Sombra interna (hundido)
+$shadow-floating: 0 8px 16px rgba(0, 0, 0, 0.2);   // Sombra flotante pronunciada
+
+
+// ============================================
+// SECCIÓN 49: GRADIENTES
+// ============================================
+// Degradados de color predefinidos
+
+$gradient-primary: linear-gradient(45deg, $color-primario, $color-secundario);   // Azul a verde
+$gradient-secondary: linear-gradient(45deg, $color-terciario, $color-acento);    // Rojo a púrpura
+$gradient-hover: linear-gradient(45deg, $color-hover, lighten($color-hover, 10%)); // Para estado hover
+$gradient-active: linear-gradient(45deg, $color-activo, lighten($color-activo, 10%)); // Para estado activo
+
+
+// ============================================
+// SECCIÓN 50: OVERLAYS (CAPAS SUPERPUESTAS)
+// ============================================
+// Capas oscuras sobre el contenido
+
+$overlay-bg-color: rgba(0, 0, 0, 0.6);  // Fondo oscuro semitransparente
+$overlay-z-index: 1100;                  // Capa muy alta (sobre modales)
+
+
+// ============================================
+// SECCIÓN 51: EFECTOS DE DESENFOQUE
+// ============================================
+// Efectos backdrop para elementos modernos
+
+$backdrop-blur: 5px;      // Cantidad de desenfoque
+$backdrop-opacity: 0.8;   // Opacidad del backdrop
+
+
+// ============================================
+// SECCIÓN 52: ESTADO FOCUS (ENFOQUE)
+// ============================================
+// Outline visible para accesibilidad
+
+$focus-outline-color: $color-primario;  // Borde azul al enfocar con teclado
+$focus-outline-width: 2px;              // Grosor del outline
+$focus-outline-style: solid;            // Estilo sólido
+
+
+// ============================================
+// SECCIÓN 53: SCROLL SUAVE
+// ============================================
+// Configuración de scroll animado
+
+$scroll-speed: 0.5s;          // Velocidad del scroll
+$scroll-ease: ease-in-out;    // Función de timing
+
+
+// ============================================
+// SECCIÓN 54: TRANSFORMACIONES INTERACTIVAS
+// ============================================
+// Escalado en interacciones
+
+$hover-scale: 1.05;   // Aumenta 5% al hacer hover
+$active-scale: 0.95;  // Reduce 5% al hacer clic
+
+
+// ============================================
+// SECCIÓN 55: OPACIDAD DE DESHABILITADO
+// ============================================
+// Transparencia para elementos inactivos
+
+$disabled-opacity: 0.6;  // 60% de opacidad (40% transparente)
+
+
+// ============================================
+// SECCIÓN 56: LOADING SPINNER
+// ============================================
+// Indicador de carga circular animado
+
+$loading-spinner-size: 40px;                  // Diámetro del spinner
+$loading-spinner-border-width: 4px;           // Grosor del borde
+$loading-spinner-border-color: $color-primario; // Color azul
